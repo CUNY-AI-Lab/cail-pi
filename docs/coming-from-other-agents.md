@@ -91,7 +91,7 @@ This package recommends two community packages for tools that Claude Code has bu
 
 ## Instructions for CUNY AI Lab models
 
-CUNY AI Lab models are open-weight models served through the lab's Gateway. Unless you have saved a default model, Pi starts on the newest DeepSeek Flash (DeepSeek V4.1 Flash, `deepseek-v4.1-flash-1017`, in November 2026); GLM 5.3 (`glm-5.3`) is another choice in `/model`. The [model catalog](https://tools.ailab.gc.cuny.edu/v1/catalog) lists every model with its context length and retirement date.
+CUNY AI Lab models are open-weight models served through the lab's Gateway. Unless you have saved a default model, Pi starts on the newest DeepSeek Flash (DeepSeek V4.1 Flash, `deepseek-v4.1-flash-1214`, in December 2026); GLM 5.3 (`glm-5.3`) is another choice in `/model`. The [model catalog](https://tools.ailab.gc.cuny.edu/v1/catalog) lists every model with its context length and retirement date.
 
 These models can follow a long instruction file written for Claude differently. Some changes help with any model:
 
